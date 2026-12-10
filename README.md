@@ -24,6 +24,7 @@ Las pruebas de las galerías se ejecutan con `python -B -m unittest discover -s 
 | Carpeta o archivo | Responsabilidad |
 | --- | --- |
 | `src/content/paginas/` | Tablas editables de cada pestaña y configuración compartida |
+| `src/data/convocatorias.json` | Convocatoria actual, catálogo compartido y archivo |
 | `src/content/news/` | Artículos extensos opcionales, cada uno con su propia URL |
 | `src/pages/` | Rutas y composición de las páginas |
 | `src/components/`, `src/layouts/`, `src/styles/` | Presentación del sitio |

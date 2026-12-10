@@ -1,0 +1,32 @@
+---
+import type { Taller } from '../../utils/convocatorias';
+import { withBase } from '../../utils/paths';
+
+interface Props {
+  talleres: Taller[];
+}
+const { talleres } = Astro.props;
+---
+
+{talleres.length > 0 && (
+  <ul class="mt-6 grid list-none gap-5 p-0 md:grid-cols-2 lg:grid-cols-3">
+    {talleres.map((taller) => (
+      <li class="card min-w-0">
+        <h3 class="text-xl font-bold text-[var(--primary)]">{taller.nombre}</h3>
+        {taller.descripcion && <p class="mt-3">{taller.descripcion}</p>}
+        <dl class="mt-4 grid gap-2 text-sm">
+          {taller.publico && <div><dt class="font-bold">Edad o nivel</dt><dd>{taller.publico}</dd></div>}
+          {taller.horario && <div><dt class="font-bold">Día y horario</dt><dd>{taller.horario}</dd></div>}
+          {taller.salon && <div><dt class="font-bold">Salón</dt><dd>{taller.salon}</dd></div>}
+          {taller.fechas && <div><dt class="font-bold">Fechas</dt><dd>{taller.fechas}</dd></div>}
+          {taller.requisitos && <div><dt class="font-bold">Requisitos</dt><dd>{taller.requisitos}</dd></div>}
+        </dl>
+        {taller.cartel && (
+          <a class="mt-4 inline-block font-semibold underline" href={withBase(taller.cartel)}>
+            Cartel de {taller.nombre} (PDF)
+          </a>
+        )}
+      </li>
+    ))}
+  </ul>
+)}

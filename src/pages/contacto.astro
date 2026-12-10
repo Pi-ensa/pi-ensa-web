@@ -4,6 +4,7 @@ import PageHero from '../components/common/PageHero.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { fields, tableRows } from '../utils/markdown-data';
 import { visibleContactChannels as channels } from '../utils/contact-channels';
+import { withBase } from '../utils/paths';
 
 const page = fields(source, 'Página');
 const questions = tableRows(source, 'Preguntas frecuentes').filter(([question, answer]) => question && answer);
@@ -23,6 +24,7 @@ const opensNewTab = (link = '') => /^https?:\/\//i.test(link);
           </details>
         ))}
       </div>
+      <a class="button secondary mt-6" href={withBase('/talleres/')}>Consultar talleres e inscripciones</a>
     </div>
   </section>
 

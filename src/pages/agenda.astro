@@ -1,9 +1,11 @@
 ---
 import source from '../content/paginas/horarios.md?raw';
 import PageHero from '../components/common/PageHero.astro';
+import FichasTalleres from '../components/common/FichasTalleres.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { scheduleSettings, workshopSchedule } from '../utils/workshop-schedule';
 import { fields } from '../utils/markdown-data';
+import { actual, archivo, estadoInscripcion, detalleInscripcion } from '../utils/convocatorias';
+import { withBase } from '../utils/paths';
 
 const page = fields(source, 'Página');
 ---
@@ -12,39 +14,32 @@ const page = fields(source, 'Página');
   <PageHero eyebrow={page.etiqueta} title={page['título principal']} description={page['introducción']} />
   <section class="section">
     <div class="container">
-      {scheduleSettings.showSchedule ? (
-        <>
-          <p class="mb-8 max-w-5xl text-lg">
-            Todas las actividades de PI-ENSA de <strong>{scheduleSettings.period}</strong> serán ofrecidas en modo <strong>{scheduleSettings.modality}</strong> con una duración de <strong>{scheduleSettings.duration}</strong>.
-          </p>
-          <div class="schedule-table-wrapper">
-            <table class="schedule-table">
-              <thead>
-                <tr>
-                  <th scope="col">Taller</th>
-                  <th scope="col">Horario</th>
-                  <th scope="col">Salón</th>
-                  <th scope="col">Fechas de inicio y término</th>
-                  <th scope="col">Observaciones</th>
-                </tr>
-              </thead>
-              <tbody>
-                {workshopSchedule.map((schedule) => (
-                  <tr>
-                    <th scope="row">{schedule.workshop}</th>
-                    <td>{schedule.time}</td>
-                    <td>{schedule.room}</td>
-                    <td>{schedule.dates}</td>
-                    <td>{schedule.notes}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          {scheduleSettings.note && <p class="mt-8 text-sm text-[var(--muted)]">{scheduleSettings.note}</p>}
-        </>
+      <div class="notice">
+        <strong>{estadoInscripcion}.</strong> {detalleInscripcion}
+        <a href={withBase('/talleres/')} class="ml-2 font-semibold underline">Ver información de inscripción</a>
+      </div>
+
+      {actual && actual.talleres.length > 0 ? (
+        <section class="mt-10" aria-labelledby="horarios-actuales">
+          <h2 id="horarios-actuales" class="text-3xl font-extrabold">Horarios · {actual.periodo}</h2>
+          <p class="mt-2">{[actual.modalidad, actual.duracion].filter(Boolean).join(' · ')}</p>
+          <FichasTalleres talleres={actual.talleres} />
+        </section>
       ) : (
-        <div class="notice"><strong>{scheduleSettings.alternateMessage}</strong></div>
+        <p class="mt-6">No hay horarios de una próxima edición publicados en este momento.</p>
+      )}
+
+      {archivo.length > 0 && (
+        <section class="mt-12" aria-labelledby="archivo-horarios">
+          <h2 id="archivo-horarios" class="text-3xl font-extrabold">Archivo de talleres</h2>
+          {archivo.map((edicion) => (
+            <details id={edicion.slug} open={archivo.length === 1} class="mt-6 scroll-mt-8 rounded-2xl border border-[var(--border)] bg-white p-4 md:p-6">
+              <summary class="cursor-pointer font-bold text-[var(--primary)]">{edicion.periodo} · Periodo concluido</summary>
+              <p class="mt-4">Horarios históricos, no vigentes. {[edicion.modalidad, edicion.duracion].filter(Boolean).join(' · ')}.</p>
+              <FichasTalleres talleres={edicion.talleres} />
+            </details>
+          ))}
+        </section>
       )}
     </div>
   </section>

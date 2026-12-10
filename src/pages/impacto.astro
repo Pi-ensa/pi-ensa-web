@@ -15,7 +15,7 @@ const columns = ['1', '2'].map((column) => content.filter((item) => item.column 
 
   <section class="section">
     <div class="container">
-      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="grid max-w-4xl gap-5 sm:grid-cols-2">
         {indicators.map(([number, description]) => (
           <article class="card">
             <p class="text-4xl font-extrabold text-[var(--primary)]">{number}</p>

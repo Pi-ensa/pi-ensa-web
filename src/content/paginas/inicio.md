@@ -12,8 +12,8 @@
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Diseño           | Principal                                                                                                                                                              |
 | Etiqueta          | Programa PI-ENSA · UDLAP                                                                                                                                              |
-| Título           | Compartimos ciencia, despertamos vocaciones....                                                                                                                        |
-| Texto             | Estudiantes y docentes de Ciencias e Ingeniería de la UDLAP acercan experiencias STEM a niñas, niños y jóvenes mediante talleres, cursos y actividades prácticas. |
+| Título           | Compartimos ciencia, despertamos vocaciones                                                                                                                        |
+| Texto             | Estudiantes y docentes de Ciencias e Ingeniería de la UDLAP acercan experiencias STEM a niñas, niños y jóvenes mediante talleres gratuitos, cursos y actividades prácticas. |
 | Imagen            | /images/general/estudiantes-pi-ensa.png                                                                                                                                |
 | Texto alternativo | Participantes de PI-ENSA durante una actividad grupal al aire libre                                                                                                    |
 | Pie de imagen     | Actividad de PI-ENSA. Archivo del programa.                                                                                                                            |
@@ -22,7 +22,7 @@
 
 | Texto              | Ruta       | Estilo     |
 | ------------------ | ---------- | ---------- |
-| Inscríbete        | /talleres/ | Principal  |
+| Talleres e inscripción | /talleres/ | Principal  |
 | Conoce el programa | /programa/ | Secundario |
 
 ## Servicio social
@@ -73,14 +73,3 @@
 | Tecnología  | Programación, electrónica, videojuegos y herramientas digitales.      |
 | Salud y vida | Bioingeniería, biomédica y actividades de primeros auxilios.          |
 | Creatividad  | Dibujo, diseño, comunicación y vínculos entre arte y ciencia.        |
-
-## Oferta destacada
-
-| Campo    | Valor                                                                                     |
-| -------- | ----------------------------------------------------------------------------------------- |
-| Diseño  | Azul                                                                                      |
-| Etiqueta | Oferta de talleres                                                                        |
-| Título  | Talleres ofertados en el periodo enero–mayo de 2026                                      |
-| Texto    | Consulta la lista de talleres y las áreas de aprendizaje que formaron parte del periodo. |
-| Botón   | Ver talleres ofertados                                                                    |
-| Ruta     | /talleres/                                                                                |

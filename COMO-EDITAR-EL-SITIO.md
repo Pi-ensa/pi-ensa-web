@@ -2,6 +2,13 @@
 
 El contenido principal del sitio se administra desde archivos Markdown. No es necesario modificar archivos Astro, TypeScript o CSS para actualizar textos, fechas, enlaces, tarjetas o convocatorias.
 
+## Enviar actualizaciones sin tocar el código
+
+- Para un cambio puntual, indica por chat el periodo, taller y el dato confirmado que cambia.
+- Para una convocatoria completa, comparte un Excel o una tabla con una fila por taller. Usa [esta plantilla CSV](docs/plantilla-talleres.csv) si te sirve. Comparte aparte el nombre del periodo, fechas de inscripción y enlace oficial al formulario cuando esté confirmado.
+- La propuesta se revisa en una vista previa. El sitio no se publica hasta que la coordinación lo apruebe.
+- No incluyas nombres de participantes, responsivas llenas ni fotos pendientes de autorización.
+
 ## Archivos de contenido
 
 Los archivos de las pestañas están en `src/content/paginas/`.
@@ -10,7 +17,7 @@ Los archivos de las pestañas están en `src/content/paginas/`.
 | --- | --- |
 | Inicio | `inicio.md` |
 | ¿Quiénes somos? | `quienes-somos.md` |
-| Inscríbete y oferta de talleres | `inscribete.md` |
+| Textos de Inscríbete | `inscribete.md` |
 | Horarios | `horarios.md` |
 | Servicio social | `servicio-social.md` |
 | Impacto | `impacto.md` |
@@ -64,9 +71,7 @@ Los controles de publicación aceptan:
 
 Estos controles se encuentran en:
 
-- `Mostrar horarios`, dentro de `horarios.md`;
 - `Mostrar fechas`, dentro de `servicio-social.md`;
-- `Publicado`, en cada taller de `inscribete.md`;
 - `Mostrar`, en cada noticia de `noticias.md`;
 - `Mostrar`, dentro de `aviso-general.md`.
 
@@ -101,7 +106,7 @@ El archivo `aviso-general.md` controla la ventana que puede aparecer al abrir In
 
 Las preguntas frecuentes y sus respuestas se administran como filas dentro de `contacto.md`. En la tabla `Canales de comunicación`, cada canal tiene su propio enlace y un campo `Mostrar`. Correo y Facebook están publicados; teléfono, Instagram, LinkedIn y YouTube pueden prepararse con anticipación y activarse cambiando `No` por `Sí` cuando exista un enlace oficial.
 
-El correo y la dirección de Facebook del pie de página se toman de esta misma tabla. No es necesario duplicarlos en `configuracion.md`. Si `Texto del enlace` está vacío, se muestra la dirección del canal sin el prefijo `mailto:` o `tel:`. El correo también se utiliza como destino alternativo cuando no hay formulario de inscripción; ocultar su tarjeta no elimina esa dirección de contacto del sitio.
+El correo y la dirección de Facebook del pie de página se toman de esta misma tabla. No es necesario duplicarlos en `configuracion.md`. Si `Texto del enlace` está vacío, se muestra la dirección del canal sin el prefijo `mailto:` o `tel:`. El correo se usa para consultas, no como formulario sustituto; ocultar su tarjeta no elimina esa dirección de contacto del sitio.
 
 ## Cambiar el fondo de una sección
 
@@ -125,8 +130,6 @@ Esto no cambia el orden de las secciones completas: mover una tabla dentro del M
 Esto aplica a:
 
 - áreas de Inicio;
-- talleres;
-- horarios de talleres;
 - fechas del servicio social;
 - indicadores de Impacto;
 - contenido de Impacto;
@@ -134,29 +137,21 @@ Esto aplica a:
 - preguntas frecuentes;
 - navegación.
 
-## Horarios de talleres
+## Convocatorias y catálogo de talleres
 
-Cada fila de la tabla `Horarios de talleres` en `horarios.md` genera un renglón con taller, horario, salón, fechas y observaciones. La columna `Publicado` acepta `Sí`, `Si` o `No` y no se muestra en el sitio. El encabezado colocado antes de la tabla se construye con los campos `Periodo`, `Modalidad` y `Duración` de la tabla `Publicación`. La dirección pública continúa siendo `/agenda/` para conservar los enlaces existentes.
+La fuente única es `src/data/convocatorias.json`. Inicio, Inscríbete y Horarios muestran el mismo estado; las dos últimas usan el mismo catálogo. Las direcciones públicas siguen siendo `/talleres/` y `/agenda/`.
 
-## Información de inscripción
-
-La explicación general, los requisitos y los pasos del registro se administran en `inscribete.md`. Las tablas `Requisitos de registro` y `Pasos del registro` permiten agregar, eliminar o reordenar elementos. En los pasos, `Texto destacado` muestra una frase en negritas y subrayada. `Botón` y `Enlace` son opcionales; si se escribe un botón sin enlace, se utiliza `Enlace del formulario` de la tabla `Información de inscripción` del mismo archivo.
+- `actual: null` indica que no hay una edición en curso anunciada. No se muestra un formulario.
+- Una edición en `actual` tiene periodo, identificador, modalidad, duración, talleres confirmados y un objeto `inscripcion`. Su estado puede ser `proxima`, `abierta` o `cerrada`. Si aún no se decidió una fecha, conserva `actual: null`. La publicación es estática: programa el cambio de estado editorial al abrir y cerrar el registro; no cambia por sí solo al llegar la fecha.
+- Solo un estado `abierta` muestra el enlace al formulario. Verifica que acepte respuestas, que las fechas correspondan al periodo y que las responsivas enlazadas sean las oficiales y estén en blanco.
+- Cuando termina una edición, pásala a `archivo` sin el objeto `inscripcion` para conservar los horarios sin enlazar formularios caducados.
+- Los campos de cada taller son `nombre`, `descripcion`, `publico` (edad o nivel), `horario`, `salon`, `fechas`, `requisitos` y `cartel`. El cartel no es obligatorio; usa una ruta como `/documentos/carteles/nombre.pdf` solo si el archivo existe. Deja en blanco lo accesorio que no se haya confirmado; no uses texto de ejemplo.
 
 ## Pasos del servicio social
 
 El campo `Calendario a publicar` de `servicio-social.md` acepta `Ordinario` o `Verano`. El calendario ordinario se usa para primavera y otoño; el de verano se usa para los proyectos especiales. Cada fila de la tabla seleccionada genera un recuadro numerado en la línea del proceso. Para agregar un paso se añade una fila; para eliminarlo se elimina su fila. La numeración y la posición se calculan automáticamente.
 
 En el calendario de verano, las columnas `Botón` y `Enlace` son opcionales. El enlace `#proyectos-especiales` abre la ventana con los proyectos registrados en la tabla `Proyectos especiales ofertados`; cualquier dirección web abre el sistema indicado en una pestaña nueva.
-
-## Publicar un taller
-
-1. Copiar el cartel PDF a `public/documentos/carteles/`.
-2. Abrir `src/content/paginas/inscribete.md`.
-3. Completar una fila de la tabla `Talleres`.
-4. Escribir una ruta como `/documentos/carteles/nombre-del-cartel.pdf`.
-5. Cambiar `Publicado` a `Sí`.
-
-Si `Publicado` tiene el valor `No`, el taller no aparece en el sitio.
 
 ## Imágenes y documentos
 
@@ -172,12 +167,6 @@ Las rutas escritas en Markdown comienzan con `/`. Por ejemplo:
 ```
 
 No deben utilizarse rutas de Windows como `C:\Users\...`.
-
-## Formularios de inscripción
-
-El formulario de niñas, niños y jóvenes se configura una sola vez en `inscribete.md`, campo `Enlace del formulario` de la tabla `Información de inscripción`. Alimenta tanto el botón inferior de inscripción como los pasos que tienen botón pero no enlace propio. Si está vacío, esos botones preparan un correo al equipo PI-ENSA.
-
-Los enlaces de postulación de estudiantes UDLAP se editan en las filas correspondientes de los calendarios de `servicio-social.md`.
 
 ## Artículos extensos de noticias (opcional)
 
@@ -198,17 +187,9 @@ Después de la segunda línea `---` se escribe el contenido normal de la noticia
 
 El nombre del archivo determina su dirección: `nombre.md` genera `/noticias/nombre/`. Esa dirección se coloca en el campo `Enlace` de la tarjeta. `draft: true` impide generar el artículo; `draft: false` lo publica. El campo `Mostrar` de la tabla sólo controla la tarjeta, no la existencia del artículo. Ocultar una tarjeta no retira una página que ya tiene enlace propio.
 
-## Editar desde GitHub
+## Vista previa antes de publicar
 
-1. Abrir el repositorio en GitHub.
-2. Entrar a `src/content/paginas/`.
-3. Abrir el archivo correspondiente.
-4. Presionar el botón del lápiz.
-5. Modificar únicamente los valores necesarios.
-6. Revisar la pestaña de vista previa.
-7. Guardar el cambio con un mensaje breve y descriptivo.
-
-El sitio se vuelve a publicar automáticamente después de guardar en la rama configurada para GitHub Pages.
+En una copia local, usa `pnpm install --frozen-lockfile`, `pnpm build` y `pnpm preview`. Revisa en celular y escritorio que la convocatoria y los horarios coincidan y que los enlaces abran. GitHub Pages vuelve público lo que llega a `main`: no edites directamente esa rama para preparar cambios.
 
 ## Antes de guardar
 

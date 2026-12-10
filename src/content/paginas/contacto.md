@@ -14,12 +14,16 @@
 
 ## Preguntas frecuentes
 
-| Pregunta                              | Respuesta                                                                                                                                                                                                 |
-| ------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ¿Qué es PI-ENSA?                    | Es una iniciativa de estudiantes y docentes de las Escuelas de Ciencias e Ingeniería de la UDLAP para acercar la ciencia, la tecnología, la ingeniería y las matemáticas a niñas, niños y jóvenes. Hola Mundo!.|
-| ¿A quiénes se dirigen los talleres? | Históricamente han participado estudiantes de primaria, secundaria y bachillerato de escuelas públicas y privadas. Cada convocatoria puede definir edades y requisitos específicos.                    |
-| ¿Quiénes imparten las actividades?  | Estudiantes universitarios, con acompañamiento académico, diseñan e implementan los talleres y comparten conocimientos, experiencias y vocaciones.                                                     |
-| ¿Cómo me registro?                  | El registro se habilita durante cada convocatoria. Para conocer el siguiente periodo, consulta la sección de Noticias o escribe al correo oficial del programa.                                          |
+| Pregunta | Respuesta |
+| --- | --- |
+| ¿Qué es PI-ENSA? | Es una iniciativa de estudiantes y docentes de las Escuelas de Ciencias e Ingeniería de la UDLAP para acercar la ciencia, la tecnología, la ingeniería y las matemáticas a niñas, niños y jóvenes. |
+| ¿A quiénes se dirigen los talleres? | A niñas, niños y jóvenes. Según el taller, la convocatoria indica la edad o el nivel escolar y los requisitos específicos. |
+| ¿Los talleres tienen costo? | No. Los talleres de PI-ENSA son gratuitos. |
+| ¿Quiénes imparten las actividades? | Estudiantes universitarios diseñan e imparten los talleres con acompañamiento académico. |
+| ¿Cómo me registro? | Durante una convocatoria abierta, completa el registro para cada participante y adjunta la carta responsiva correspondiente. Consulta el estado de la convocatoria en Inscríbete. |
+| ¿Quién firma la carta responsiva? | Si la persona participante es menor de 18 años, la firma su madre, padre o tutor. A partir de los 18 años, la firma la propia persona participante. |
+| ¿El registro confirma un lugar? | El equipo de PI-ENSA revisa el registro y la carta responsiva y comunica la confirmación al correo indicado en el formulario. |
+| ¿Dónde consulto cómo llegar a mi taller? | En Horarios se indican el edificio y el salón de cada actividad presencial confirmada. Si tienes dudas sobre el ingreso al campus, escribe al correo institucional de PI-ENSA antes de asistir. |
 
 ## Canales de comunicación
 

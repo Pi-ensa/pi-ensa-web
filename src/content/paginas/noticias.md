@@ -7,6 +7,7 @@
 | Título del navegador | Noticias PI-ENSA |
 | Etiqueta              | PI-ENSA          |
 | Título principal     | Noticias         |
+| Mensaje sin noticias | No hay noticias nuevas publicadas por el momento. |
 
 ## Noticias publicadas
 

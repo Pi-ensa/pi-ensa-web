@@ -5,10 +5,11 @@
 | Campo                 | Valor                                                              |
 | --------------------- | ------------------------------------------------------------------ |
 | Título del navegador | Servicio social PI-ENSA                                           |
-| Descripción SEO      | Fechas del proceso de aceptación de estudiantes UDLAP en PI-ENSA. |
+| Descripción SEO | Conoce el proceso de servicio social de estudiantes UDLAP en PI-ENSA. |
 | Etiqueta              | PI-ENSA                                                            |
-| Título principal     | Proceso de aceptación para estudiantes UDLAP                      |
-| Introducción         | Consulta el calendario del proceso de servicio social de PI-ENSA.  |
+| Título principal | Servicio social con PI-ENSA |
+| Introducción | Estudiantes UDLAP colaboran en el diseño y la realización de talleres para niñas, niños y jóvenes. |
+| Título del calendario | Archivo · Primavera 2026 |
 
 ## Información general
 
@@ -16,23 +17,20 @@
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
 | Mostrar fechas        | Si                                                                                                                             |
 | Calendario a publicar | Ordinario                                                                                                                      |
-| Estado                | Proceso Primavera 2026 concluido.                                                                                              |
-| Mensaje               | La próxima convocatoria se publicará en Otoño 2026.                                                                         |
-| Nota                  | Calendario elaborado a partir del programa de actividades 2026 de PI-ENSA. Las fechas de futuras convocatorias pueden cambiar. |
+| Estado | No hay una convocatoria de servicio social vigente publicada en este sitio. |
+| Mensaje | El calendario siguiente es una referencia de un periodo concluido. |
+| Nota | Este archivo muestra las fechas documentadas del proceso de Primavera 2026. Las fechas del siguiente proceso se indicarán en su propia convocatoria. |
 
 ## Fechas del proceso ordinario
 
 | Fecha                    | Actividad                         | Descripción                                                                                  | Botón   | Enlace                |
 | ------------------------ | --------------------------------- | --------------------------------------------------------------------------------------------- | -------- | --------------------- |
-| Por definir              | Postula en el sistema             | Registra tu postulación en el sistema institucional de la UDLAP dentro del periodo indicado. | Postular | https://www.udlap.mx/ |
 | 23 de enero de 2026      | Sesión informativa               | Presentación en línea del programa y del proceso de participación para estudiantes UDLAP.  |          |                       |
 | 24 de enero de 2026      | Encuesta de interés              | Registro de intereses y disponibilidad para integrarse a las actividades del programa.        |          |                       |
 | 26 y 27 de enero de 2026 | Dinámicas de reclutamiento       | Actividades de selección; la sesión del 27 de enero se documentó en modalidad presencial.  |          |                       |
 | 30 de enero de 2026      | Notificación de aceptación      | Comunicación de resultados a las y los estudiantes seleccionados.                            |          |                       |
 | 3 de febrero de 2026     | Inicio e integración de equipos  | Arranque de actividades e integración presencial de los equipos de trabajo.                  |          |                       |
 | 4 de febrero de 2026     | Formación: Enseñar a enseñar 1 | Primera sesión de preparación para el diseño y acompañamiento de talleres.                |          |                       |
-| Por definir              | Inicio de talleres                | Comienzo de los talleres impartidos por las y los estudiantes participantes.                  |          |                       |
-| Por definir              | Término de talleres              | Cierre del periodo de talleres y conclusión de las actividades programadas.                  |          |                       |
 
 ## Fechas del proceso de verano
 

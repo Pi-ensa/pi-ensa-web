@@ -16,9 +16,7 @@
 | Número | Descripción                                                                                 |
 | ------- | -------------------------------------------------------------------------------------------- |
 | 1,413   | Participaciones de niñas, niños y jóvenes registradas entre Otoño 2015 y Primavera 2021. |
-| 16      | Máximo de talleres ofrecidos en un periodo de Primavera.                                    |
-| Número | Lorem ipsum: información pendiente por definir.                                             |
-| Número | Lorem ipsum: información pendiente por definir.                                             |
+| 16      | Máximo de talleres en una edición de primavera, según el informe de 2015–2021.                                    |
 
 ## Contenido
 

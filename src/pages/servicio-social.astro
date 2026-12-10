@@ -6,6 +6,7 @@ import { fields } from '../utils/markdown-data';
 import { specialProjects, studentProcessDates, studentProcessSettings } from '../utils/student-process';
 
 const page = fields(source, 'Página');
+const calendarLabel = page['título del calendario'] || 'Calendario del proceso';
 ---
 
 <BaseLayout title={page['título del navegador']} description={page['descripción seo']}>
@@ -13,13 +14,14 @@ const page = fields(source, 'Página');
 
   <section class="section">
     <div class="container max-w-5xl">
-      {!studentProcessSettings.showDates && (
+      {(studentProcessSettings.status || studentProcessSettings.message) && (
         <div class="notice">
           <strong>{studentProcessSettings.status}</strong>{' '}{studentProcessSettings.message}
         </div>
       )}
 
-      <div class="relative mt-12">
+      <h2 class="mb-8 mt-12 text-2xl font-bold">{calendarLabel}</h2>
+      <div class="relative">
           <div class="absolute bottom-0 left-6 top-0 w-1 rounded-full bg-[var(--border)] md:left-1/2 md:-translate-x-1/2" aria-hidden="true"></div>
           <ol class="space-y-8">
             {studentProcessDates.map((item, index) => {
@@ -32,7 +34,7 @@ const page = fields(source, 'Página');
                   ]}>
                     <article class="card card-link relative h-full">
                       {studentProcessSettings.showDates && <p class="eyebrow">{item.date}</p>}
-                      <h2 class="mt-2 text-2xl font-bold">{item.title}</h2>
+                      <h3 class="mt-2 text-2xl font-bold">{item.title}</h3>
                       <p class="mt-3 text-[var(--muted)]">{item.description}</p>
                       {item.button && item.link === '#proyectos-especiales' && (
                         <button class="button mt-5" type="button" data-open-projects aria-haspopup="dialog">

@@ -1,0 +1,153 @@
+{
+  "actual": null,
+  "archivo": [
+    {
+      "periodo": "Primavera 2026",
+      "slug": "primavera-2026",
+      "modalidad": "Presencial",
+      "duracion": "Dos horas a la semana",
+      "talleres": [
+        {
+          "nombre": "Biomédica",
+          "descripcion": "",
+          "publico": "15 a 18 años",
+          "horario": "Lunes 18:00–20:00",
+          "salon": "CN-112",
+          "fechas": "16/02 a 20/04",
+          "requisitos": "Requiere traer zapatos cerrados y pantalones sin romper obligatorios.",
+          "cartel": ""
+        },
+        {
+          "nombre": "Ciencias, Química y Nanotecnología",
+          "descripcion": "",
+          "publico": "12 a 18 años",
+          "horario": "Jueves 17:30–19:30",
+          "salon": "CI-111",
+          "fechas": "19/02 a 16/04",
+          "requisitos": "Requiere traer zapatos cerrados y pantalones sin romper obligatorios.",
+          "cartel": ""
+        },
+        {
+          "nombre": "De emprendedor a empresario",
+          "descripcion": "",
+          "publico": "14 a 18 años",
+          "horario": "Miércoles 18:00–20:00",
+          "salon": "IA-214",
+          "fechas": "18/02 a 15/04",
+          "requisitos": "",
+          "cartel": ""
+        },
+        {
+          "nombre": "Dibujo por computadora",
+          "descripcion": "",
+          "publico": "12 a 18 años",
+          "horario": "Miércoles 18:00–20:00",
+          "salon": "CN-218",
+          "fechas": "18/02 a 15/04",
+          "requisitos": "",
+          "cartel": ""
+        },
+        {
+          "nombre": "Diseño de contenido digital",
+          "descripcion": "",
+          "publico": "10 a 16 años",
+          "horario": "Martes 17:00–19:00",
+          "salon": "HU-223",
+          "fechas": "17/02 a 14/04",
+          "requisitos": "",
+          "cartel": ""
+        },
+        {
+          "nombre": "Excel",
+          "descripcion": "",
+          "publico": "12 a 18 años",
+          "horario": "Sábado 11:00–13:00",
+          "salon": "CN-218",
+          "fechas": "21/02 a 25/04",
+          "requisitos": "",
+          "cartel": ""
+        },
+        {
+          "nombre": "Física experimental",
+          "descripcion": "",
+          "publico": "12 a 18 años",
+          "horario": "Lunes 17:00–19:00",
+          "salon": "CN-119",
+          "fechas": "16/02 a 20/04",
+          "requisitos": "",
+          "cartel": ""
+        },
+        {
+          "nombre": "Ingeniándotelas",
+          "descripcion": "",
+          "publico": "10 a 15 años",
+          "horario": "Jueves 18:00–20:00",
+          "salon": "IA-213",
+          "fechas": "19/02 a 16/04",
+          "requisitos": "",
+          "cartel": ""
+        },
+        {
+          "nombre": "Inglés por computadora",
+          "descripcion": "",
+          "publico": "9 a 15 años",
+          "horario": "Sábado 11:00–13:00",
+          "salon": "CN-202",
+          "fechas": "21/02 a 25/04",
+          "requisitos": "",
+          "cartel": ""
+        },
+        {
+          "nombre": "Inteligencia artificial",
+          "descripcion": "",
+          "publico": "Para estudiantes de bachillerato o preparatoria",
+          "horario": "Lunes 17:30–19:30",
+          "salon": "CN-218",
+          "fechas": "16/02 a 20/04",
+          "requisitos": "",
+          "cartel": ""
+        },
+        {
+          "nombre": "Introducción a la ingeniería",
+          "descripcion": "",
+          "publico": "12 a 18 años",
+          "horario": "Sábado 9:00–11:00",
+          "salon": "CN-237",
+          "fechas": "21/02 a 25/04",
+          "requisitos": "",
+          "cartel": ""
+        },
+        {
+          "nombre": "Mathexplora",
+          "descripcion": "",
+          "publico": "12 a 18 años",
+          "horario": "Miércoles 17:00–19:00",
+          "salon": "IA-213",
+          "fechas": "18/02 a 15/04",
+          "requisitos": "",
+          "cartel": ""
+        },
+        {
+          "nombre": "Programación",
+          "descripcion": "",
+          "publico": "13 a 17 años",
+          "horario": "Lunes 18:00–20:00",
+          "salon": "CN-101",
+          "fechas": "16/02 a 20/04",
+          "requisitos": "",
+          "cartel": ""
+        },
+        {
+          "nombre": "Robótica",
+          "descripcion": "",
+          "publico": "11 a 18 años",
+          "horario": "Viernes 18:00–20:00",
+          "salon": "CN-112",
+          "fechas": "20/02 a 24/04",
+          "requisitos": "Zapatos cerrados y pantalones sin romper.",
+          "cartel": ""
+        }
+      ]
+    }
+  ]
+}

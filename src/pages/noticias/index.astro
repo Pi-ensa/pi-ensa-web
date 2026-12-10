@@ -23,6 +23,12 @@ const imageFor = (image = '') => isExternal(image) ? image : withBase(image);
   <PageHero eyebrow={page.etiqueta} title={page['título principal']} />
   <section class="section">
     <div class="container grid gap-6 md:grid-cols-2">
+      {entries.length === 0 && (
+        <div class="notice md:col-span-2">
+          <p>{page['mensaje sin noticias'] || 'No hay noticias nuevas publicadas por el momento.'}</p>
+          <a class="button secondary mt-4" href={withBase('/talleres/')}>Consultar talleres e inscripciones</a>
+        </div>
+      )}
       {entries.map((entry, index) => {
         const dialogId = `noticia-popup-${index + 1}`;
         const gallery = galleryRows.filter((item) => item.news === (entry.gallery || entry.title));
